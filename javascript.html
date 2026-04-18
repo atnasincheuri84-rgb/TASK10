@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Exercises</title>
+</head>
+<body>
+
+<h2>1. Variables Example</h2>
+<script>
+var num = 10;
+var floatNum = 10.5;
+var str = "Hello";
+var bool = true;
+
+document.write(num + "<br>");
+document.write(floatNum + "<br>");
+document.write(text + "<br>");
+document.write(isTrue + "<br>");
+</script>
+
+<h2>2. Prompt and Alert</h2>
+<script>
+var name = prompt("Enter your name:");
+var id = prompt("Enter your Student ID:");
+alert("Name: " + name + "\nStudent ID: " + id);
+</script>
+
+<h2>3. Marks Division</h2>
+<script>
+var marks = prompt("Enter your marks:");
+
+if (marks >= 80 && marks <= 100) {
+    alert("Distinction");
+} else if (marks >= 60 && marks < 80) {
+    alert("First Division");
+} else if (marks >= 50 && marks < 60) {
+    alert("Second Division");
+} else if (marks >= 40 && marks < 50) {
+    alert("Third Division");
+} else {
+    alert("Fail");
+}
+</script>
+
+<h2>4. Day using Switch</h2>
+<script>
+var day = parseInt(prompt("Enter number (1-7):"));
+
+switch(day) {
+    case 1: alert("Sunday"); break;
+    case 2: alert("Monday"); break;
+    case 3: alert("Tuesday"); break;
+    case 4: alert("Wednesday"); break;
+    case 5: alert("Thursday"); break;
+    case 6: alert("Friday"); break;
+    case 7: alert("Saturday"); break;
+    default: alert("Invalid");
+}
+</script>
+
+<h2>5. Display Images</h2>
+<script>
+    document.write("<h3>5. Images</h3>");
+
+var image = ["1.jpg", "2.jpg", "3.jpg", "4.jpg"];
+
+for (var i = 1; i <= 4; i++) {
+    document.write('<img src="' + i + '.jpg" width="100">');
+}
+
+</script>
+
+<h2>6. Multiplication Table of 5</h2>
+<script>
+for (var i = 1; i <= 10; i++) {
+    document.write("5 * " + i + " = " + (5 * i) + "<br>");
+}
+</script>
+
+<h2>7. Table with Alternate Row Color</h2>
+<script>
+document.write("<table border='1'>");
+
+for (var i = 1; i <= 5; i++) {
+    if (i % 2 == 0) {
+        document.write("<tr style='background-color: lightgreen;'>");
+    } else {
+        document.write("<tr>");
+    }
+
+    document.write("<td>Row " + i + "</td>");
+    document.write("<td>Data</td>");
+    document.write("</tr>");
+}
+
+document.write("</table><br>");
+</script>
+
+<h2>8. Join Array Elements</h2>
+<script>
+var myColor = ["Red", "Green", "White", "Black"];
+
+document.write(myColor.toString() + "<br>");
+document.write(myColor.join() + "<br>");
+document.write(myColor.join('+') + "<br><br>");
+</script>
+
+<h2>9. Sum and Product of Array</h2>
+<script>
+var array1 = [1, 2, 3, 4, 5];
+var sum = 0;
+var product = 1;
+
+for (var i = 0; i < array1.length; i++) {
+    sum += array1[i];
+    product *= array1[i];
+}
+
+document.write("Sum: " + sum + "<br>");
+document.write("Product: " + product + "<br><br>");
+</script>
+
+<h2>10. Area of Rectangle</h2>
+<script>
+function areaRectangle(length, breadth) {
+    return length * breadth;
+}
+
+var result = areaRectangle(5, 10);
+document.write("Area of Rectangle: " + result + "<br><br>");
+</script>
+
+<h2>11. Add Items to Array</h2>
+
+<input type="text" id="text1">
+<input type="button" value="Add" onclick="add_element_to_array()">
+<input type="button" value="Display" onclick="display_array()">
+
+<div id="Result"></div>
+
+<script>
+var x = 0;
+var array2 = [];
+
+function add_element_to_array() {
+    array2[x] = document.getElementById("text1").value;
+    alert("Element: " + array2[x] + " Added at index " + x);
+    x++;
+    document.getElementById("text1").value = "";
+}
+
+function display_array() {
+    var e = "<hr/>";
+    for (var y = 0; y < array2.length; y++) {
+        e += "Element " + y + " = " + array2[y] + "<br/>";
+    }
+    document.getElementById("Result").innerHTML = e;
+}
+</script>
+
+</body>
+</html>
